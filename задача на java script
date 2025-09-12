@@ -1,6 +1,10 @@
-const s = 'AaBbCcDd'; вводим переменную
-const upper = [...s].filter((_, i) => i % 2 === 0).join(''); создаем список фильтруя по четным четным символам
-const lower = [...s].filter((_, i) => i % 2 === 1).join(''); создаем список фильтруя по четным нечетным символам
-
-console.log(upper); выводим список с заглавными буквами
-console.log(lower); выводим список с маленьками буквами
+public class Main {
+    public static void main(String[] args) {
+        int[] arr = {1, 2, 3, 4, 5};
+        int s = 0;
+        for (int x : arr) {
+            s += x;
+        }
+        System.out.println(s);
+    }
+}
